@@ -253,7 +253,7 @@ export default function Accueil() {
                 <span className="tag-icon">
                   <Icone size={26} />
                 </span>
-                <span className="art-title">{avecItalique(champ(article.titre, langue), champ(article.titreItalique, langue))}</span>
+                <span className="art-title">{avecItalique(champ(article.accroche || article.titre, langue), champ(article.titreItalique, langue))}</span>
               </Link>
             );
           })}
