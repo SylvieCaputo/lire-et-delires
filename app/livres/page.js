@@ -27,7 +27,7 @@ export default function Rubrique() {
             <span className="tag-icon">
               <IconeLivres size={26} />
             </span>
-            <span className="art-title">{avecItalique(champ(article.titre, langue), champ(article.titreItalique, langue))}</span>
+            <span className="art-title">{avecItalique(champ(article.accroche || article.titre, langue), champ(article.titreItalique, langue))}</span>
           </Link>
         ))}
       </div>
