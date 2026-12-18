@@ -46,7 +46,7 @@ export default function FinArticle({ article, langue = "fr" }) {
                   </span>
                   <span className="art-title">
                     {avecItalique(
-                      champ(a.titre, langue),
+                      champ(a.accroche || a.titre, langue),
                       champ(a.titreItalique, langue)
                     )}
                   </span>
